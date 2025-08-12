@@ -1,0 +1,12 @@
+[submodule "smt-circuit"]
+	path = smt-circuit
+	url = https://github.com/ple1n/smt-circuit
+[submodule "circom-scotia"]
+	path = circom-scotia
+	url = https://github.com/ple1n/circom-scotia
+[submodule "freenet-ping/circom/circomlib"]
+	path = freenet-ping/circom/circomlib
+	url = https://github.com/iden3/circomlib
+[submodule "ExpanderCompilerCollection"]
+	path = ExpanderCompilerCollection
+	url = https://github.com/PolyhedraZK/ExpanderCompilerCollection
